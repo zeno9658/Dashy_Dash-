@@ -1,0 +1,35 @@
+# 管理者向けページのサンプルです。
+# 実際の構築では学内サーバーの管理画面（仮想化基盤、NAS、DNS、iLO など）へのリンクを並べていましたが、
+# 公開リポジトリのためホスト名・IP アドレスはダミーに置き換えています。
+pageInfo:
+  title: 管理者向け
+sections:
+  - name: 管理者向けLinks
+    items:
+      - title: システム管理
+        url: https://ie.u-ryukyu.ac.jp/syskan/
+        statusCheck: true
+  - name: 管理用
+    items:
+      - title: 仮想化基盤（例）
+        url: https://hypervisor.example.local:8006
+        statusCheck: true
+      - title: NAS（例）
+        url: http://nas.example.local/ui/signin
+        statusCheck: true
+      - title: DNS 管理（例）
+        url: https://dns.example.local/login
+        statusCheck: true
+  - name: iLO
+    items:
+      - title: サーバー1（例）
+        url: https://192.0.2.10
+        statusCheck: true
+      - title: サーバー2（例）
+        url: https://192.0.2.11
+        statusCheck: true
+pages:
+  - name: Work
+    path: work.yml
+  - name: Home
+    path: home.yml

@@ -1,0 +1,330 @@
+pages:
+  - name: Work
+    path: work.yml
+  - name: Infra
+    path: infra.yml
+  - name: Home
+    path: home.yml
+title: 知能情報コース
+description: ダッシュボード
+navLinks:
+  - title: GitHub
+    path: https://github.com/Lissy93/dashy
+    target: newtab
+  - title: Documentation
+    path: https://dashy.to/docs
+    target: newtab
+appConfig:
+  theme: one-dark
+  layout: auto
+  iconSize: medium
+  routingMode: hash
+sections:
+  - name: Getting Started
+    icon: fas fa-rocket
+    items:
+      - title: Dashy Live
+        description: Development a project management links for Dashy
+        icon: https://i.ibb.co/qWWpD0v/astro-dab-128.png
+        statusCheck: true
+        url: https://live.dashy.to/
+        target: newtab
+        id: 0_1481_dashylive
+      - title: GitHub
+        description: Source Code, Issues and Pull Requests
+        statusCheck: true
+        url: https://github.com/lissy93/dashy
+        icon: favicon
+        id: 1_1481_github
+      - title: Docs
+        description: Configuring & Usage Documentation
+        provider: Dashy.to
+        icon: far fa-book
+        statusCheck: true
+        url: https://dashy.to/docs
+        id: 2_1481_docs
+      - title: Showcase
+        description: See how others are using Dashy
+        statusCheck: true
+        url: https://github.com/Lissy93/dashy/blob/master/docs/showcase.md
+        icon: far fa-grin-hearts
+        id: 3_1481_showcase
+      - title: Config Guide
+        description: See full list of configuration options
+        statusCheck: true
+        url: https://github.com/Lissy93/dashy/blob/master/docs/configuring.md
+        icon: fas fa-wrench
+        id: 4_1481_configguide
+      - title: Support
+        description: Get help with Dashy, raise a bug, or get in contact
+        statusCheck: true
+        url: https://github.com/Lissy93/dashy/blob/master/.github/SUPPORT.md
+        icon: far fa-hands-helping
+        id: 5_1481_support
+    widgets:
+      - type: clock
+        options:
+          timeZone: Asia/Tokyo
+          hideDate: false
+          hideSeconds: false
+          use12Hour: false
+        id: 0_1481_clock
+    displayData:
+      sortBy: default
+      rows: 1
+      cols: 1
+      collapsed: false
+      hideForGuests: false
+  - name: 一般ユーザ向け
+    displayData:
+      sortBy: default
+      rows: 1
+      cols: 1
+      collapsed: false
+      hideForGuests: false
+    items:
+      - title: 修学の手引き
+        description: テスト
+        url: https://ie.u-ryukyu.ac.jp/students/study-teaching-licence/#study-guide
+        statusCheck: true
+        id: 0_124710_
+      - title: コース履修規定
+        statusCheck: true
+        url: https://ie.u-ryukyu.ac.jp/students/study-teaching-licence/#course-rule
+        id: 1_124710_
+      - title: コース履修計画法
+        statusCheck: true
+        url: https://ie.u-ryukyu.ac.jp/students/study-teaching-licence/#course-plan
+        id: 2_124710_
+      - title: 時間割
+        statusCheck: true
+        url: https://ie.u-ryukyu.ac.jp/students/timetable/current/
+        id: 3_124710_
+      - title: 教員免許コース
+        statusCheck: true
+        url: >-
+          https://ie.u-ryukyu.ac.jp/students/study-teaching-licence/#teacher-licence
+        id: 4_124710_
+      - title: 教職員紹介
+        statusCheck: true
+        url: https://ie.u-ryukyu.ac.jp/prospective/staff/
+        id: 5_124710_
+      - title: オフィスアワー
+        statusCheck: true
+        url: https://ie.u-ryukyu.ac.jp/students/office-hour/
+        id: 6_124710_
+      - title: 研究室紹介
+        statusCheck: true
+        url: https://ie.u-ryukyu.ac.jp/prospective/laboratory/
+        id: 7_124710_
+      - title: 大学院
+        statusCheck: true
+        url: https://ie.u-ryukyu.ac.jp/students/graduate/
+        id: 8_124710_
+      - title: 就職関連
+        statusCheck: true
+        url: https://ie.u-ryukyu.ac.jp/students/get-a-job/
+        id: 9_124710_
+      - title: インストール大会
+        statusCheck: true
+        url: https://ie.u-ryukyu.ac.jp/syskan/service/
+        id: 10_124710_
+      - title: 各システムの利用方法
+        statusCheck: true
+        url: https://ie.u-ryukyu.ac.jp/students/install/#howtouse
+        id: 11_124710_
+      - title: システム利用申請
+        statusCheck: true
+        url: https://ie.u-ryukyu.ac.jp/students/install/#request
+        id: 12_124710_
+      - title: 卒業論文
+        statusCheck: true
+        url: https://ie.u-ryukyu.ac.jp/students/graduation-study/
+        id: 13_124710_
+      - title: enpit
+        statusCheck: true
+        url: https://ie.u-ryukyu.ac.jp/enpit/
+        id: 14_124710_enpit
+      - title: Mattermost
+        statusCheck: true
+        url: https://ie.u-ryukyu.ac.jp/syskan/service/mattermost/
+        id: 15_124710_mattermost
+      - title: 知能情報コースYoutube
+        statusCheck: true
+        url: >-
+          https://www.youtube.com/@%E7%90%89%E7%90%83%E5%A4%A7%E5%AD%A6%E5%B7%A5%E5%AD%A6%E9%83%A8%E7%9F%A5-k7i/featured
+        id: 16_124710_youtube
+      - title: 図書館
+        statusCheck: true
+        url: https://www.lib.u-ryukyu.ac.jp/
+        id: 17_124710_
+      - title: 知能情報コース紹介サイト
+        statusCheck: true
+        url: https://chinojo-pr.studio.site/
+        id: 18_124710_
+  - name: 在学生向け
+    displayData:
+      sortBy: default
+      rows: 1
+      cols: 1
+      collapsed: false
+      hideForGuests: false
+    items:
+      - title: 学科サーバーでVM作成
+        url: https://ie.u-ryukyu.ac.jp/syskan/service/ie-virsh/
+        statusCheck: true
+        id: 0_109583_vm
+      - title: システム管理
+        url: https://ie.u-ryukyu.ac.jp/syskan/
+        statusCheck: true
+        id: 1_109583_
+  - name: その他
+    displayData:
+      sortBy: default
+      rows: 1
+      cols: 1
+      collapsed: false
+      hideForGuests: false
+    items:
+      - title: 琉大入試専門Youtube
+        statusCheck: true
+        url: >-
+          https://www.youtube.com/@%E7%90%89%E5%A4%A7%E5%85%A5%E8%A9%A6%E8%AA%B2/featured
+        id: 0_44961_youtube
+  - name: プログラミング
+    displayData:
+      sortBy: default
+      rows: 1
+      cols: 1
+      collapsed: false
+      hideForGuests: false
+    items:
+      - title: Progate
+        statusCheck: true
+        url: https://prog-8.com/
+        id: 0_87519_progate
+      - title: Paizaラーニング
+        statusCheck: true
+        url: https://paiza.jp/
+        id: 1_87519_paiza
+      - title: Recrusion
+        statusCheck: true
+        url: https://recursionist.io/
+        id: 2_87519_recrusion
+      - title: Atcoder
+        statusCheck: true
+        url: https://atcoder.jp/
+        id: 3_87519_atcoder
+      - title: Aizu Online judge
+        statusCheck: true
+        url: https://judge.u-aizu.ac.jp/onlinejudge/index.jsp
+        id: 4_87519_aizuonlinejudge
+  - name: 各種生成AI
+    displayData:
+      sortBy: default
+      rows: 1
+      cols: 1
+      collapsed: false
+      hideForGuests: false
+    items:
+      - title: ChatGPT
+        statusCheck: true
+        url: https://chatgpt.com/
+        statusCheckHeaders:
+          X-Custom-Header: foobar
+        id: 0_108011_chatgpt
+      - title: Claude
+        statusCheck: true
+        url: https://claude.ai/new
+        statusCheckHeaders:
+          X-Custom-Header: foobar
+        id: 1_108011_claude
+      - title: Gemini
+        statusCheck: true
+        url: https://gemini.google.com/app
+        id: 2_108011_gemini
+      - title: Copilot
+        statusCheck: true
+        url: https://www.microsoft.com/ja-jp/microsoft-365-copilot
+        id: 3_108011_copilot
+  - name: コーディング支援AI
+    displayData:
+      sortBy: default
+      rows: 1
+      cols: 1
+      collapsed: false
+      hideForGuests: false
+    items:
+      - title: Github Copilot
+        statusCheck: true
+        url: https://github.com/features/copilot?locale=ja
+        id: 0_126569_githubcopilot
+      - title: Amazon Q Developer
+        statusCheck: true
+        url: https://aws.amazon.com/jp/q/developer/
+        id: 1_126569_amazonqdeveloper
+      - title: Gemini code assistant
+        statusCheck: true
+        url: https://codeassist.google/
+        id: 2_126569_geminicodeassistant
+      - title: Cursor
+        statusCheck: true
+        url: https://cursor.com/ja
+        id: 3_126569_cursor
+  - name: 1,2年生向け
+    displayData:
+      sortBy: default
+      rows: 1
+      cols: 1
+      collapsed: false
+      hideForGuests: false
+    items:
+      - title: プログラミング基礎1
+        description: 當間先生の授業資料です
+        statusCheck: true
+        url: >-
+          https://tiglon.jim.u-ryukyu.ac.jp/portal/Public/Syllabus/DetailMain.aspx?lct_year=2025&lct_cd=610004072&je_cd=1
+        id: 0_88196_
+      - title: プログラミング基礎2
+        statusCheck: true
+        url: https://ie.u-ryukyu.ac.jp/~tnal/2024/prog2/#w14
+        id: 1_88196_
+      - title: データマイニング
+        statusCheck: true
+        url: https://ie.u-ryukyu.ac.jp/~tnal/2025/dm/
+        id: 2_88196_
+  - name: 議事録用AI
+    displayData:
+      sortBy: default
+      rows: 1
+      cols: 1
+      collapsed: false
+      hideForGuests: false
+    items:
+      - title: Notta
+        statusCheck: true
+        url: https://www.notta.ai/
+        id: 0_123615_notta
+      - title: tldv
+        statusCheck: true
+        url: https://tldv.io/
+        id: 1_123615_tldv
+      - title: otter.ai
+        statusCheck: true
+        url: https://otter.ai/
+        id: 2_123615_otterai
+      - title: Rimo Voice
+        statusCheck: true
+        url: https://rimo.app/en/about/voice
+        id: 3_123615_rimovoice
+      - title: toruno（リコー）
+        statusCheck: true
+        url: https://toruno.biz/
+        id: 4_123615_toruno
+      - title: LINE WORKS AiNote
+        statusCheck: true
+        url: https://line-works.com/
+        id: 5_123615_lineworksainote
+pageInfo:
+  title: 知能情報コース　
+  navLinks: []

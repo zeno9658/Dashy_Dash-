@@ -1,0 +1,202 @@
+pageInfo:
+  title: 利用者向け
+sections:
+  - name: 利用者向けLink
+    items:
+      - title: 修学の手引き
+        statusCheck: true
+        url: https://ie.u-ryukyu.ac.jp/students/study-teaching-licence/#study-guide
+        id: 0_118086_
+      - title: コース履修規定
+        statusCheck: true
+        url: https://ie.u-ryukyu.ac.jp/students/study-teaching-licence/#course-rule
+        id: 1_118086_
+      - title: コース履修計画法
+        statusCheck: true
+        url: https://ie.u-ryukyu.ac.jp/students/study-teaching-licence/#course-plan
+        id: 2_118086_
+      - title: 時間割
+        statusCheck: true
+        url: https://ie.u-ryukyu.ac.jp/students/timetable/current/
+        id: 3_118086_
+      - title: 教員免許コース
+        statusCheck: true
+        url: >-
+          https://ie.u-ryukyu.ac.jp/students/study-teaching-licence/#teacher-licence
+        id: 4_118086_
+      - title: 教職員紹介
+        statusCheck: true
+        url: https://ie.u-ryukyu.ac.jp/prospective/staff/
+        id: 5_118086_
+      - title: オフィスアワー
+        statusCheck: true
+        url: https://ie.u-ryukyu.ac.jp/students/office-hour/
+        id: 6_118086_
+      - title: 研究室紹介
+        statusCheck: true
+        url: https://ie.u-ryukyu.ac.jp/prospective/laboratory/
+        id: 7_118086_
+      - title: 大学院
+        statusCheck: true
+        url: https://ie.u-ryukyu.ac.jp/students/graduate/
+        id: 8_118086_
+      - title: 就職関連
+        statusCheck: true
+        url: https://ie.u-ryukyu.ac.jp/students/get-a-job/
+        id: 9_118086_
+      - title: インストール大会
+        statusCheck: true
+        url: https://ie.u-ryukyu.ac.jp/syskan/service/
+        id: 10_118086_
+      - title: 各システムの利用方法
+        statusCheck: true
+        url: https://ie.u-ryukyu.ac.jp/students/install/#howtouse
+        id: 11_118086_
+      - title: システム利用申請
+        statusCheck: true
+        url: https://ie.u-ryukyu.ac.jp/students/install/#request
+        id: 12_118086_
+      - title: 卒業論文
+        statusCheck: true
+        url: https://ie.u-ryukyu.ac.jp/students/graduation-study/
+        id: 13_118086_
+      - title: enpit
+        statusCheck: true
+        url: https://ie.u-ryukyu.ac.jp/enpit/
+        id: 14_118086_enpit
+      - title: Mattermost
+        statusCheck: true
+        url: https://ie.u-ryukyu.ac.jp/syskan/service/mattermost/
+        id: 15_118086_mattermost
+      - title: 知能情報コースYoutube
+        statusCheck: true
+        url: >-
+          https://www.youtube.com/@%E7%90%89%E7%90%83%E5%A4%A7%E5%AD%A6%E5%B7%A5%E5%AD%A6%E9%83%A8%E7%9F%A5-k7i/featured
+        id: 16_118086_youtube
+      - title: 図書館
+        statusCheck: true
+        url: https://www.lib.u-ryukyu.ac.jp/
+        id: 17_118086_
+      - title: 知能情報コース紹介サイト
+        statusCheck: true
+        url: https://chinojo-pr.studio.site/
+        id: 18_118086_
+      - title: 学科サーバーでVM作成
+        statusCheck: true
+        url: https://ie.u-ryukyu.ac.jp/syskan/service/ie-virsh/
+        id: 19_118086_vm
+  - name: プログラミング
+    items:
+      - title: Progate
+        statusCheck: true
+        url: https://prog-8.com/
+        id: 0_87519_progate
+      - title: Paizaラーニング
+        statusCheck: true
+        url: https://paiza.jp/
+        id: 1_87519_paiza
+      - title: Recrusion
+        statusCheck: true
+        url: https://recursionist.io/
+        id: 2_87519_recrusion
+      - title: Atcoder
+        statusCheck: true
+        url: https://atcoder.jp/
+        id: 3_87519_atcoder
+      - title: Aizu Online judge
+        statusCheck: true
+        url: https://judge.u-aizu.ac.jp/onlinejudge/index.jsp
+        id: 4_87519_aizuonlinejudge
+  - name: 各種生成AI
+    items:
+      - title: ChatGPT
+        statusCheck: true
+        url: https://chatgpt.com/
+        id: 0_108011_chatgpt
+      - title: Claude
+        statusCheck: true
+        url: https://claude.ai/new
+        id: 1_108011_claude
+      - title: Gemini
+        statusCheck: true
+        url: https://gemini.google.com/app
+        id: 2_108011_gemini
+      - title: Copilot
+        statusCheck: true
+        url: https://www.microsoft.com/ja-jp/microsoft-365-copilot
+        id: 3_108011_copilot
+  - name: コーディング支援AI
+    items:
+      - title: Github Copilot
+        statusCheck: true
+        url: https://github.com/features/copilot?locale=ja
+        id: 0_126569_githubcopilot
+      - title: Amazon Q Developer
+        statusCheck: true
+        url: https://aws.amazon.com/jp/q/developer/
+        id: 1_126569_amazonqdeveloper
+      - title: Gemini code assistant
+        statusCheck: true
+        url: https://codeassist.google/
+        id: 2_126569_geminicodeassistant
+      - title: Cursor
+        statusCheck: true
+        url: https://cursor.com/ja
+        id: 3_126569_cursor
+      - title: test
+        id: 4_126569_test
+  - name: 1,2年生向け
+    displayData:
+      sortBy: default
+      rows: 1
+      cols: 1
+      collapsed: false
+      hideForGuests: false
+    items:
+      - title: プログラミング基礎1
+        description: 當間先生の授業資料です
+        statusCheck: true
+        url: >-
+          https://tiglon.jim.u-ryukyu.ac.jp/portal/Public/Syllabus/DetailMain.aspx?lct_year=2025&lct_cd=610004072&je_cd=1
+        id: 0_88196_
+      - title: プログラミング基礎2
+        statusCheck: true
+        url: https://ie.u-ryukyu.ac.jp/~tnal/2024/prog2/#w14
+        id: 1_88196_
+      - title: データマイニング
+        statusCheck: true
+        url: https://ie.u-ryukyu.ac.jp/~tnal/2025/dm/
+        id: 2_88196_
+  - name: 議事録用AI
+    items:
+      - title: Notta
+        statusCheck: true
+        url: https://www.notta.ai/
+        id: 0_123615_notta
+      - title: tldv
+        statusCheck: true
+        url: https://tldv.io/
+        id: 1_123615_tldv
+      - title: otter.ai
+        statusCheck: true
+        url: https://otter.ai/
+        id: 2_123615_otterai
+      - title: Rimo Voice
+        statusCheck: true
+        url: https://rimo.app/en/about/voice
+        id: 3_123615_rimovoice
+      - title: toruno（リコー）
+        statusCheck: true
+        url: https://toruno.biz/
+        id: 4_123615_toruno
+      - title: LINE WORKS AiNote
+        statusCheck: true
+        url: https://line-works.com/
+        id: 5_123615_lineworksainote
+pages:
+  - name: Work
+    path: work.yml
+  - name: Infra
+    path: infra.yml
+  - name: Home
+    Path: home.yml

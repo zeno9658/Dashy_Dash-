@@ -1,0 +1,7 @@
+pageInfo:
+  title: Home
+sections:
+  - name: Home Links
+    items:
+      - title: メインダッシュボードへ
+        url: "http://localhost:8080/"
